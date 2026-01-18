@@ -28,7 +28,7 @@ public class Main {
         System.out.println("[INFO] Network online. Branch connected: " + branch.getName());
 
         // 2. Register Actors (Guest & Payer)
-        Guest newGuest = new Guest("Sameer Dad Khan", "Karachi, Sindh");
+        Guest newGuest = new Guest("Ubaid Ur Rehman", "Karachi, Sindh");
         ReservePayer account = new ReservePayer("5555-6666-7777-8888", "ACC-101");
         
         System.out.println("[INFO] Guest Profile Loaded: " + newGuest.getName());
